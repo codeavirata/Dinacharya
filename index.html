@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dinacharya Launcher — your day, in slots</title>
 <link rel="canonical" href="https://asgsoftwares.github.io/Dinacharya/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232dd4bf'/%3E%3Ctext x='32' y='46' font-size='38' text-anchor='middle' fill='%23021210' font-family='serif'%3E%E0%A4%A6%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="theme-color" content="#06100f">
 <meta name="description" content="Dinacharya Launcher is a free Android home screen that turns your day into slots: alarms for each slot, app locks, Library mode, Quiet mode and honest insights. No account needed. In 7 languages.">
 <meta property="og:type" content="website">
@@ -13,10 +15,15 @@
 <meta property="og:title" content="Dinacharya Launcher: your day, in slots">
 <meta property="og:description" content="An Android home screen that plans your day, rings an alarm for every slot, locks distractions and tells you honestly how the day went.">
 <meta property="og:url" content="https://asgsoftwares.github.io/Dinacharya/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://asgsoftwares.github.io/Dinacharya/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dinacharya Launcher logo with the line: Your day, in slots.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asgsoftwares.github.io/Dinacharya/assets/og-image.png">
 <meta name="twitter:title" content="Dinacharya Launcher: your day, in slots">
 <meta name="twitter:description" content="Daily routine launcher for Android with slot alarms, app locks, Library mode and Quiet mode.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Dinacharya Launcher","alternateName":"दिनचर्या","operatingSystem":"Android","applicationCategory":"ProductivityApplication","description":"Daily routine launcher for Android with slot alarms, app locks, Library mode, Quiet mode and insights.","inLanguage":["en","hi","mr","gu","bn","ta","te"],"url":"https://asgsoftwares.github.io/Dinacharya/","author":{"@type":"Organization","name":"ASG"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Dinacharya Launcher","alternateName":"दिनचर्या","operatingSystem":"Android","applicationCategory":"ProductivityApplication","description":"Daily routine launcher for Android with slot alarms, app locks, Library mode, Quiet mode and insights.","inLanguage":["en","hi","mr","gu","bn","ta","te"],"url":"https://asgsoftwares.github.io/Dinacharya/","image":"https://asgsoftwares.github.io/Dinacharya/assets/logo-1024.png","author":{"@type":"Organization","name":"ASG"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Manrope:wght@300..800&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Gujarati:wght@400;600&family=Noto+Sans+Bengali:wght@400;600&family=Noto+Sans+Tamil:wght@400;600&family=Noto+Sans+Telugu:wght@400;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
@@ -51,7 +58,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* ---------- nav ---------- */
 nav{position:fixed;z-index:50;left:50%;top:14px;translate:-50% 0;width:min(1000px,100% - 24px);display:flex;align-items:center;gap:6px;padding:8px 10px 8px 18px;border-radius:999px;background:rgba(8,20,19,.62);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--line);transition:background .3s,transform .3s}
 nav .logo{font-family:var(--display);font-weight:600;font-size:1.05rem;letter-spacing:.01em;display:flex;align-items:center;gap:10px;margin-right:auto}
-nav .logo b{display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:conic-gradient(from 200deg,var(--teal),var(--amber),var(--teal));color:#021210;font-family:"Tiro Devanagari Hindi",serif;font-size:1rem}
+nav .logo b{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#0B1F1D;box-shadow:0 0 0 1px #24423E}nav .logo b svg{width:22px;height:22px}
 nav a.l{padding:8px 14px;border-radius:999px;font-size:.88rem;color:var(--mute);transition:.25s}
 nav a.l:hover,nav a.l.on{color:var(--ink);background:var(--glass2)}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:.95rem;position:relative;isolation:isolate;transition:transform .25s cubic-bezier(.2,.9,.3,1.4),box-shadow .3s}
@@ -289,6 +296,8 @@ footer b{color:var(--ink)}
 .flinks{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-bottom:14px}
 .flinks a{color:var(--mute);transition:.25s}.flinks a:hover{color:var(--teal)}
 .soon{opacity:.85}
+.fmark{width:44px;height:44px;margin:0 auto 12px;border-radius:13px;background:#0B1F1D;box-shadow:0 0 0 1px #24423E;display:grid;place-items:center}.fmark svg{width:30px;height:30px}
+.applogo{width:92px;height:92px;margin:0 auto 22px;border-radius:26px;background:#0B1F1D;box-shadow:0 0 0 1px #24423E,0 24px 60px -18px rgba(0,0,0,.7),0 0 80px -20px rgba(45,212,191,.45);display:grid;place-items:center}.applogo svg{width:64px;height:64px}
 </style>
 </head>
 <body>
@@ -298,7 +307,7 @@ footer b{color:var(--ink)}
 <div id="spot" aria-hidden="true"></div>
 
 <nav>
-  <a class="logo" href="#top"><b>द</b>Dinacharya</a>
+  <a class="logo" href="#top" aria-label="Dinacharya Launcher, back to top"><b><svg viewBox="14 14 72 72" aria-hidden="true"><rect x="22" y="28" width="40" height="10" rx="5" fill="#EAF6F3" fill-opacity=".28"/><rect x="22" y="45" width="56" height="10" rx="5" fill="#2DD4BF"/><rect x="22" y="62" width="30" height="10" rx="5" fill="#EAF6F3" fill-opacity=".28"/><rect x="57" y="21" width="3.5" height="58" rx="1.75" fill="#FBBF24"/></svg></b>Dinacharya</a>
   <a class="l" href="#about">About</a><a class="l" href="#demo">Try a day</a>
   <a class="l" href="#features">Features</a>
   <a class="l" href="#story">How it works</a>
@@ -543,7 +552,7 @@ footer b{color:var(--ink)}
 <section class="final" id="get">
   <div class="orb" aria-hidden="true"></div>
   <div class="wrap">
-    <span class="kick rv">Start tomorrow morning</span>
+    <div class="applogo rv"><svg viewBox="14 14 72 72" aria-hidden="true"><rect x="22" y="28" width="40" height="10" rx="5" fill="#EAF6F3" fill-opacity=".28"/><rect x="22" y="45" width="56" height="10" rx="5" fill="#2DD4BF"/><rect x="22" y="62" width="30" height="10" rx="5" fill="#EAF6F3" fill-opacity=".28"/><rect x="57" y="21" width="3.5" height="58" rx="1.75" fill="#FBBF24"/></svg></div><span class="kick rv">Start tomorrow morning</span>
     <h2 class="rv">Give your day a <em>shape.</em></h2>
     <p class="sub rv" style="margin-inline:auto">Free to try on Android. Make a routine in a few minutes and let the phone do the reminding.</p>
     <div class="cta rv">
@@ -559,7 +568,7 @@ footer b{color:var(--ink)}
 <footer>
   <div class="wrap">
     <div class="flinks"><a href="#about">About</a><a href="#faq">FAQ</a><a href="https://sites.google.com/view/dinacharyalauncher" target="_blank" rel="noopener">Privacy policy</a><a href="mailto:mtsingh730@gmail.com">Contact</a></div>
-    <div><b>Dinacharya Launcher</b> · दिनचर्या</div>
+    <div class="fmark"><svg viewBox="14 14 72 72" aria-hidden="true"><rect x="22" y="28" width="40" height="10" rx="5" fill="#EAF6F3" fill-opacity=".28"/><rect x="22" y="45" width="56" height="10" rx="5" fill="#2DD4BF"/><rect x="22" y="62" width="30" height="10" rx="5" fill="#EAF6F3" fill-opacity=".28"/><rect x="57" y="21" width="3.5" height="58" rx="1.75" fill="#FBBF24"/></svg></div><div><b>Dinacharya Launcher</b> · दिनचर्या</div>
     <div class="mark">© 2026 | Developed by <em>ASG</em></div>
   </div>
 </footer>
