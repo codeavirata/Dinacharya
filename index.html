@@ -26,7 +26,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Dinacharya Launcher","alternateName":"दिनचर्या","operatingSystem":"Android","applicationCategory":"ProductivityApplication","description":"Daily routine launcher for Android with slot alarms, app locks, Library mode, Quiet mode and insights.","inLanguage":["en","hi","mr","gu","bn","ta","te"],"url":"https://codeavirata.github.io/Dinacharya/","image":"https://codeavirata.github.io/Dinacharya/assets/logo-1024.png","author":{"@type":"Organization","name":"Code Avirata"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Manrope:wght@300..800&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Gujarati:wght@400;600&family=Noto+Sans+Bengali:wght@400;600&family=Noto+Sans+Tamil:wght@400;600&family=Noto+Sans+Telugu:wght@400;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Manrope:wght@300..800&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Gujarati:wght@400;600&family=Noto+Sans+Bengali:wght@400;600&family=Noto+Sans+Tamil:wght@400;600&family=Noto+Sans+Telugu:wght@400;600&family=Noto+Sans+Arabic:wght@400;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
 <style>
 @property --hue { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
 @property --p   { syntax: "<number>"; inherits: true; initial-value: 0; }
@@ -328,7 +328,7 @@ footer b{color:var(--ink)}
         <a class="btn gho" href="#demo" data-mag>Try a day in the app ↓</a>
       </div>
       <div class="facts rv" style="--d:.38s">
-        <div><b data-n="7">0</b><span>languages</span></div>
+        <div><b data-n="15">0</b><span>languages</span></div>
         <div><b data-n="4">0</b><span>phone modes</span></div>
         <div><b data-n="0" data-zero>0</b><span>accounts needed</span></div>
       </div>
@@ -365,7 +365,7 @@ footer b{color:var(--ink)}
 <div class="intro"><div class="rv">
 <p><b>Dinacharya</b> (दिनचर्या) means <i>daily routine</i>. Dinacharya Launcher is an Android home screen built around one idea: you divide your day into <b>slots</b>, and the phone helps you live them.</p>
 <p>It wakes you, rings an alarm when each slot begins, quiets the phone, locks the apps that pull you away, and at night shows you <b>what really happened</b>, including the gaps.</p>
-<p>It works fully on your phone. There is no account to make, and the developer has no server and cannot see your routine.</p>
+<p>It works fully on your phone. There is no account to make, and the developer cannot see your routine: it stays on your phone unless you back it up to your own Google Drive.</p>
 </div>
 <div class="who rv" style="--d:.1s">
 <div><span>📚</span><p style="margin:0"><b>Students and exam aspirants</b><small>Study slots, library hours, no feed during revision.</small></p></div>
@@ -473,6 +473,21 @@ footer b{color:var(--ink)}
         <p>Going to bed early, or up before the alarm? Tell the app. The day shifts with you and no alarm rings for a slot you have already begun.</p>
       </article>
 
+      <article class="card rv" data-tilt>
+        <div class="ico" style="--g:linear-gradient(135deg,#7dd3fc,#2dd4bf)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z"/></svg></div>
+        <h3>Start from a template, or send yours</h3>
+        <p>A new routine can start from a day that already fits: UPSC, SSC and Banking, Board exams, JEE and NEET, College or Working professional. Change every slot, and undo it if you want. Send your routine to a friend as a message with a code, or share your day as a picture.</p>
+      </article>
+      <article class="card rv" data-tilt>
+        <div class="ico" style="--g:linear-gradient(135deg,#fbbf24,#fb7185)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8 20 8v6z"/></svg></div>
+        <h3>Invite a friend, get Pro days</h3>
+        <p>Share your code. A friend who enters it gets 7 days of Pro, and you earn Pro days too once the friend has used the app on two different days. The app shows the whole schedule before you share.</p>
+      </article>
+      <article class="card rv" data-tilt>
+        <div class="ico" style="--g:linear-gradient(135deg,#a78bfa,#7dd3fc)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 7h-9v2h9V7zm0 8h-9v2h9v-2zM5.54 11 2 7.46l1.41-1.41 2.12 2.12 4.24-4.24 1.41 1.41L5.54 11zm0 8L2 15.46l1.41-1.41 2.12 2.12 4.24-4.24 1.41 1.41L5.54 19z"/></svg></div>
+        <h3>Set up only what you choose</h3>
+        <p>The app first asks what you want it to do, and asks your phone only for what those features need, with the reason first. Settings has a Feature guide, and Strict routine can lock the running day so your saved routine stays honest.</p>
+      </article>
       <article class="card w12 rv" data-tilt style="--d:.08s">
         <div class="ico" style="--g:linear-gradient(135deg,#fbbf24,#fde68a)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.200 4.800 12l-1.400 1.400L9 19 21 7l-1.400-1.400z"/></svg></div>
         <h3>To-dos and goals that live inside the slot</h3>
@@ -517,8 +532,8 @@ footer b{color:var(--ink)}
 <section id="languages">
   <div class="wrap">
     <span class="kick rv">Speaks your language</span>
-    <h2 class="rv">Seven languages, <em>one</em> routine.</h2>
-    <p class="sub rv">The whole app, alarms and reports included, in English, हिन्दी, मराठी, ગુજરાતી, বাংলা, தமிழ் and తెలుగు.</p>
+    <h2 class="rv">Fifteen languages, <em>one</em> routine.</h2>
+    <p class="sub rv">The whole app, alarms and reports included, in English, हिन्दी, मराठी, ગુજરાતી, বাংলা, தமிழ், తెలుగు, Français, Italiano, Русский, Deutsch, Español, Bahasa Indonesia, Português and العربية (which reads from right to left).</p>
     <div class="langs">
       <div class="lg rv" id="lg"></div>
       <div class="panel say rv" id="say"></div>
@@ -546,7 +561,7 @@ footer b{color:var(--ink)}
 <details><summary>Does it read my notifications or messages?</summary><p>No. Quiet mode only changes the phone's ringer and Do Not Disturb. The app does not read messages, contacts, photos or location.</p></details>
 <details><summary>Which permissions does it ask for, and why?</summary><p>Alarms and notifications to ring for each slot. Usage access to show phone time and, if you choose, to power locks. Display over other apps for the optional Strong lock. Do Not Disturb access for Quiet mode. Each is optional and explained in the app before you allow it.</p></details>
 <details><summary>Is it free?</summary><p>You can use it free, with small ads on a few screens. Dinacharya Pro removes the ads and unlocks extra features.</p></details>
-<details><summary>Which languages does it speak?</summary><p>English, हिन्दी, मराठी, ગુજરાતી, বাংলা, தமிழ் and తెలుగు.</p></details>
+<details><summary>Which languages does it speak?</summary><p>English, हिन्दी, मराठी, ગુજરાતી, বাংলা, தமிழ், తెలుగు, Français, Italiano, Русский, Deutsch, Español, Bahasa Indonesia, Português and العربية.</p></details>
 <details><summary>How do I report a problem or share an idea?</summary><p>Write to <a href="mailto:codeavirata.support@gmail.com" style="color:var(--teal)">codeavirata.support@gmail.com</a>. In the app, Settings can copy a short problem note you can send along.</p></details>
 </div></div></section>
 <section class="final" id="get">
@@ -664,7 +679,7 @@ footer b{color:var(--ink)}
   scrub.value = nowMin(); demo(+scrub.value);
 
   /* ---------- marquee ---------- */
-  const words = ["Slots","Alarms","Locks","Library mode","Quiet mode","Do Not Disturb","Insights","Goals","Breaks","Early sleep","No response","Reports","Seven languages"];
+  const words = ["Slots","Alarms","Locks","Library mode","Quiet mode","Do Not Disturb","Insights","Goals","Breaks","Early sleep","No response","Reports","Fifteen languages"];
   $("#marq").innerHTML = [...words, ...words].map(w => `<span>${w}</span>`).join("");
 
   /* ---------- reveal ---------- */
@@ -733,13 +748,21 @@ footer b{color:var(--ink)}
     ["ગુજરાતી","gu","ભણવાનો સમય થયો. ફોન શાંત છે અને તમારી ઍપ લૉક છે.","'Noto Sans Gujarati'"],
     ["বাংলা","bn","পড়ার সময় হয়েছে। ফোন শান্ত আছে আর আপনার অ্যাপ লক করা।","'Noto Sans Bengali'"],
     ["தமிழ்","ta","படிக்கும் நேரம். தொலைபேசி அமைதியாக உள்ளது, உங்கள் செயலிகள் பூட்டப்பட்டுள்ளன.","'Noto Sans Tamil'"],
-    ["తెలుగు","te","చదువుకునే సమయం. ఫోన్ నిశ్శబ్దంగా ఉంది, మీ యాప్‌లు లాక్ అయ్యాయి.","'Noto Sans Telugu'"]
+    ["తెలుగు","te","చదువుకునే సమయం. ఫోన్ నిశ్శబ్దంగా ఉంది, మీ యాప్‌లు లాక్ అయ్యాయి.","'Noto Sans Telugu'"],
+    ["Français","fr","C’est l’heure d’étudier. Votre téléphone est silencieux et vos applis sont verrouillées.","Noto Sans, Manrope"],
+    ["Italiano","it","È ora di studiare. Il telefono è silenzioso e le tue app sono bloccate.","Noto Sans, Manrope"],
+    ["Русский","ru","Время заниматься. Телефон беззвучен, а ваши приложения заблокированы.","Noto Sans, Manrope"],
+    ["Deutsch","de","Zeit zum Lernen. Dein Handy ist stumm und deine Apps sind gesperrt.","Noto Sans, Manrope"],
+    ["Español","es","Hora de estudiar. Tu teléfono está en silencio y tus apps están bloqueadas.","Noto Sans, Manrope"],
+    ["Bahasa Indonesia","id","Waktunya belajar. Ponsel Anda senyap dan aplikasi Anda terkunci.","Noto Sans, Manrope"],
+    ["Português","pt","Hora de estudar. Seu celular está em silêncio e seus apps estão bloqueados.","Noto Sans, Manrope"],
+    ["العربية","ar","حان وقت الدراسة. هاتفك صامت وتطبيقاتك مقفلة.","'Noto Sans Arabic'"]
   ];
   const lg = $("#lg"), say = $("#say");
   LANG.forEach((l, i) => { const b = document.createElement("button"); b.textContent = l[0]; b.lang = l[1]; b.style.fontFamily = l[3] + ", sans-serif"; b.onclick = () => pick(i); lg.appendChild(b); });
   function pick(i) {
     $$("button", lg).forEach((b, j) => b.classList.toggle("on", j === i));
-    const l = LANG[i]; say.innerHTML = `<small>${l[0]}</small><span lang="${l[1]}" style="font-family:${l[3]},var(--display),serif">${l[2]}</span>`;
+    const l = LANG[i]; say.setAttribute("dir", l[1] === "ar" ? "rtl" : "ltr"); say.innerHTML = `<small>${l[0]}</small><span lang="${l[1]}" style="font-family:${l[3]},var(--display),serif">${l[2]}</span>`;
   }
   pick(0);
   if (!reduce) { let li = 0, userTouched = false; lg.addEventListener("click", () => userTouched = true); setInterval(() => { if (!userTouched && !document.hidden) { li = (li + 1) % LANG.length; pick(li); } }, 3600); }
