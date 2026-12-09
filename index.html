@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Dinacharya Launcher — your day, in slots</title>
+<title>Dinacharya Minimalist Launcher — your day, in slots</title>
 <link rel="canonical" href="https://codeavirata.github.io/Dinacharya/">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -782,7 +782,7 @@ footer b{color:var(--ink)}
 
 
   /* Google Play link: set PLAY_URL when the app is live on Play */
-  const PLAY_URL = "";
+  const PLAY_URL = "https://play.google.com/store/apps/details?id=app.dinacharya.launcher";
   $$("#playLink, a.btn.pri[href='#get']").forEach(a => {
     if (PLAY_URL) { if (a.id === "playLink") { a.href = PLAY_URL; a.target = "_blank"; a.rel = "noopener"; } return; }
     if (a.id === "playLink") { a.classList.add("soon"); a.lastChild.textContent = " Coming soon on Google Play"; }
