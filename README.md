@@ -1,2 +1,2 @@
 # Dinacharya-Site
-A website for Dinacharya Launcher
+A website for Dinacharya: Focus Launcher
