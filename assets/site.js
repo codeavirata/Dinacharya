@@ -22,7 +22,7 @@
     { id: 'work', name: 'Deep work', short: 'Deep work', start: 9 * 60, end: 13 * 60, color: '#2D6A4F', ring: 'vibrate',
       apps: ['shut', 'shut', 'shut', 'open', 'open', 'open'],
       what: 'A lock closes the Social, Video and Games groups while a Deep work slot is on, and Quiet mode sets the ringer to vibrate. Messages, Notes and the phone stay open.',
-      foot: 'An ordinary lock can be broken with a wait and a typed sentence. A strict lock cannot.' },
+      foot: 'An ordinary lock can be broken with a wait and a typed sentence. In Disciple mode it cannot.' },
     { id: 'lunch', name: 'Lunch and recharge', short: 'Lunch', start: 13 * 60, end: 15 * 60, color: '#C9A24B', ring: 'ring',
       apps: ['open', 'open', 'open', 'open', 'open', 'open'],
       what: 'A meal slot has no locks and the phone rings as usual. The slot still has an alarm that asks what you will do next.',
